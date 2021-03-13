@@ -7,6 +7,6 @@
 * ![Langues - Editer](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/lang.gif) Pour afficher la boîte de dialogue qui permet de gérer les dictionnaires.
 * ![Langues - Sélectionner](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/langsel.gif) Pour sélectionner le dictionnaire qui sera utilisé par le logiciel.
 * ![Inverser cases](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/inverse.gif) Pour inverser un road book. Cependant, il y a trois limitations qui sont indiqués par le logiciel lors de l'opération d'inversion:
- * Le logiciel ne repositionne pas forcément les Raz (Remise à zéro au bon endroit).
- * Le logiciel ne sait pas inverser le sens d'une image gif ou jpeg.
- * Le logiciel ne sait pas inverser un cap car il ne connaît que le cap de destination (et pas celui de provenance).
+>  * Le logiciel ne repositionne pas forcément les Raz (Remise à zéro au bon endroit).
+>  * Le logiciel ne sait pas inverser le sens d'une image gif ou jpeg.
+>  * Le logiciel ne sait pas inverser un cap car il ne connaît que le cap de destination (et pas celui de provenance).

@@ -9,8 +9,7 @@ Il existe huit présentation différentes pour les cases. Pour chacune d'elle il
 
 | Avec numéro de case | Sans numéro de case |
 | ------------- |:-------------:|
-| ![Présentation case par défaut](pcdef.jpg) | ![Présentation case par défaut sans numéro](pcdefs.jpg) |
-| Avec numéro de case | Sans numéro de case |
+| ![Présentation case par défaut](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcdef.jpg) | ![Présentation case par défaut sans numéro](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcdefs.jpg) |
 
 == Présenation: Sans total ==
 

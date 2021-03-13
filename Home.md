@@ -1,4 +1,4 @@
-= Avant tout =
+# Avant tou
 JvRoad est un outil d'aide à la rédaction de road-book. Ce produit a été conçu en fonction des demandes de ses premiers utilisateurs sur le terrain. Et il continuera à évoluer en fonction des demandes (lorsqu'elles sont réalistes !) de ses utilisateurs. Historiquement, JvRoad est la quatrième génération d'éditeur de road book (les trois premiers sont Road, Road32 et Road 3000). Cette documentation se décompose en plusieurs parties:
 * La première partie est consacrée à l'installation du logiciel, à sa configuration.
 * La deuxième partie comporte le manuel de formation qui explique comment réaliser un road-book. Cette partie sous-entend que la rédaction de road-book n'est pas un exercice inconnu de votre part.

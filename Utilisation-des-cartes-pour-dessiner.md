@@ -8,21 +8,21 @@ Chaque dessin d'une case est le résultat de la superposition de cinq cartes. Le
 
 ## Les cartes 
 Pour chaque dessin d'une case, on dispose de cinq cartes qui seront superposées en transparence lors de l'impression. Les quatre premières cartes peuvent être du type:
-* ![Carte: Carrefour](mapcarref.gif) Carrefour
-* ![Carte: Rond point](maprondp.gif) Rond point
-* ![Carte: Grille](mapgrid.gif) Grille
-* ![Carte: Cliparts](mapclip.gif) Cliparts
-* ![Carte: Cap](mapcap.gif) Cap
-* ![Carte: Heures](mapclock.gif) Heures
-* ![Carte: Arcs et plans](maparc.gif) Arcs et plans
-* ![Carte: Texte](maptext.gif) Texte
-* ![Carte: Vectorielle](mapvect.gif) Vectorielle
-* ![Carte: Bornes](mapborne.gif) Bornes
-* ![Carte: Mille pattes](mapmil.gif) Mille pattes
-* ![Carte: Image](mapgif.gif) Image
-* ![Carte: Lignes de texte](maplinetext.gif) Lignes de texte
-* ![Carte: Ponts](mappont.gif) Ponts
-* ![Carte: Villes](mapville.gif) Villes
+* ![Carte: Carrefour](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/mapcarref.gif) Carrefour
+* ![Carte: Rond point](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/maprondp.gif) Rond point
+* ![Carte: Grille](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/mapgrid.gif) Grille
+* ![Carte: Cliparts](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/mapclip.gif) Cliparts
+* ![Carte: Cap](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/mapcap.gif) Cap
+* ![Carte: Heures](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/mapclock.gif) Heures
+* ![Carte: Arcs et plans](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/maparc.gif) Arcs et plans
+* ![Carte: Texte](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/maptext.gif) Texte
+* ![Carte: Vectorielle](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/mapvect.gif) Vectorielle
+* ![Carte: Bornes](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/mapborne.gif) Bornes
+* ![Carte: Mille pattes](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/mapmil.gif) Mille pattes
+* ![Carte: Image](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/mapgif.gif) Image
+* ![Carte: Lignes de texte](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/maplinetext.gif) Lignes de texte
+* ![Carte: Ponts](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/mappont.gif) Ponts
+* ![Carte: Villes](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/mapville.gif) Villes
 
 La dernière carte est du type Objets. Dans cette carte, la zone de dessin est décomposée en une grille de 10 cases par 10 cases dans lesquelles on peut placer des objets comme une maison, un hopital, ... Sur l'image qui suit, nous pouvons distinguer une grande maison (rectangle avec les diagonales en noir).
 

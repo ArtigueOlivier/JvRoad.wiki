@@ -7,7 +7,6 @@ Il existe huit présentation différentes pour les cases. Pour chacune d'elle il
 
 == Présenation: Défaut ==
 
-{| class="wikitable" style="text-align: center; "
 |[[Fichier:Pcdef.jpg|Présentation case par défaut]]
 |[[Fichier:Pcdefs.jpg|Présentation case par défaut sans numéro]]
 |-
@@ -127,13 +126,11 @@ Il existe huit présentation différentes pour les cases. Pour chacune d'elle il
 
 ## Présenation: Raid orienté distance totale 
 
-{| class="wikitable" style="text-align: center; "
+
 |![Présenation: Raid orienté distance totale](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcrott.jpg)
-|![Présenation: Raid orienté distance totale sans numéro](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcrotts.jpg)
-|-
-|Avec numéro de case
-|Sans numéro de case
-|}
+|![Présenation: Raid orienté distance totale sans numéro](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcrotts.jpg)|
+|Avec numéro de case|Sans numéro de case|
+
 
 ## Et maintenant 
 Revoir: [[Formation : La mise en page|La mise en page]] | Prochaine étape: [[Formation : La mise en page au niveau des pages|La mise en page au niveau des pages]]

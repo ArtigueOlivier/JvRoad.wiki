@@ -1,4 +1,4 @@
-[[JvRoad documentation|Accueil]] > Manuel de référence
+[[JvRoad documentation|Home]] > Manuel de référence
 
 # Les sections 
 * [[Manuel de référence : Les commandes du menu|Les commandes du menu]]

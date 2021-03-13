@@ -7,11 +7,7 @@ Il existe huit présentation différentes pour les cases. Pour chacune d'elle il
 
 ## Présenation: Défaut
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Tables        | Are           |
 | ![Présentation case par défaut](pcdef.jpg) | ![Présentation case par défaut sans numéro](pcdefs.jpg) |
 | Avec numéro de case | Sans numéro de case |
 

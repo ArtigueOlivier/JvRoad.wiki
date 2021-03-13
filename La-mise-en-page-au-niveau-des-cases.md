@@ -7,7 +7,7 @@ Il existe huit présentation différentes pour les cases. Pour chacune d'elle il
 
 ## Présenation: Défaut
 
-| [[Fichier:Pcdef.jpg|Présentation case par défaut]] | [[Fichier:Pcdefs.jpg|Présentation case par défaut sans numéro]] |
+| ![Présentation case par défaut](pcdef.jpg) | ![Présentation case par défaut sans numéro](pcdefs.jpg) |
 | Avec numéro de case | Sans numéro de case |
 
 == Présenation: Sans total ==

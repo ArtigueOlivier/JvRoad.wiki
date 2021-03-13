@@ -1,4 +1,4 @@
-[[JvRoad documentation|Accueil]] > [[Manuel de référence|Manuel de référence]] > Les boîtes de dialogues
+[[JvRoad documentation|Home]] > [[Manuel de référence|Manuel de référence]] > Les boîtes de dialogues
 
 Certaines d'entre elles ne sont pas accessibles dans la version d'évaluation.
 

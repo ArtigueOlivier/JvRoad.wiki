@@ -1,4 +1,4 @@
-[[JvRoad documentation|Accueil]] > [[Formation|Formation]] > La mise en page au niveau des cases
+[[JvRoad documentation|Home]] > [[Formation|Formation]] > La mise en page au niveau des cases
 
 ## Les présentations
 Il existe huit présentation différentes pour les cases. Pour chacune d'elle il est possible d'indiquer:

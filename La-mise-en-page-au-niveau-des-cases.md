@@ -127,9 +127,9 @@ Il existe huit présentation différentes pour les cases. Pour chacune d'elle il
 ## Présenation: Raid orienté distance totale 
 
 
-|![Présenation: Raid orienté distance totale](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcrott.jpg)|![Présenation: Raid orienté distance totale sans numéro](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcrotts.jpg)|
+{|![Présenation: Raid orienté distance totale](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcrott.jpg)|![Présenation: Raid orienté distance totale sans numéro](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcrotts.jpg)|
 
-|Avec numéro de case|Sans numéro de case|
+|Avec numéro de case|Sans numéro de case|}
 
 
 ## Et maintenant 

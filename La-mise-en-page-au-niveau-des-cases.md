@@ -5,109 +5,77 @@ Il existe huit présentation différentes pour les cases. Pour chacune d'elle il
 * Si on souhaite afficher le numéro des cases (Choisir Options dans le menu Présentation)
 * La taille de la police pour le commentaire (Choisir Options dans le menu Présentation).
 
-## Présenation: Défaut
+## Présentation: Défaut
 
 | Avec numéro de case | Sans numéro de case |
 | ------------- |:-------------:|
 | ![Présentation case par défaut](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcdef.jpg) | ![Présentation case par défaut sans numéro](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcdefs.jpg) |
 
-## Présenation: Sans total 
+## Présentation: Sans total 
 
 | Avec numéro de case | Sans numéro de case |
 | ------------- |:-------------:|
-|[[Fichier:Pcst.jpg|Présentation de case sans total]]
-|[[Fichier:Pcsts.jpg|Présentation de case sans total, ni numéro]]
-|-
-|Avec numéro de case
-|Sans numéro de case
-|}
+| ![Présentation de case sans total](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcst.jpg) | ![Présentation de case sans total, ni numéro](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcsts.jpg) |
 
-## Présenation: Rallye
+## Présentation: Rallye
 
 | Avec numéro de case | Sans numéro de case |
 | ------------- |:-------------:|
-|[[Fichier:Pcral.jpg|Présentation: Rallye]]
-|[[Fichier:Pcrals.jpg|Présentation: Rallye sans numéro]]
-|-
-|Avec numéro de case
-|Sans numéro de case
-|}
+| ![Présentation: Rallye](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcral.jpg) | ![Présentation: Rallye sans numéro](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcrals.jpg) |
 
-## Présenation: Rallye orientée distance partielle
+## Présentation: Rallye orientée distance partielle
 
 | Avec numéro de case | Sans numéro de case |
 | ------------- |:-------------:|
-|[[Fichier:Pcralp.jpg|Présentation: Rallye orienté distance partielle]]
-|[[Fichier:Pcralps.jpg|Présentation: Rallye orienté distance partielle sans numéro]]
-|-
-|Avec numéro de case
-|Sans numéro de case
-|}
+| ![Présentation: Rallye orienté distance partielle](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcralp.jpg) | ![Présentation: Rallye orienté distance partielle sans numéro](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcralps.jpg) |
 
-## Présenation: Rallye orientée distance totale
+## Présentation: Rallye orientée distance totale
 
 | Avec numéro de case | Sans numéro de case |
 | ------------- |:-------------:|
-|[[Fichier:Pcralt.jpg|Présenation: Rallye orientée distance totale]]
-|[[Fichier:Pcralts.jpg|Présenation: Rallye orientée distance totale sans numéro]]
-|-
-|Avec numéro de case
-|Sans numéro de case
-|}
+| ![Présentation: Rallye orientée distance totale](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcralt.jpg) | [Présentation: Rallye orientée distance totale sans numéro](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcralts.jpg) |
 
-## Présenation: Dessin maximum
+## Présentation: Dessin maximum
 
 | Avec numéro de case | Sans numéro de case |
 | ------------- |:-------------:|
-|[[Fichier:Pcdm.jpg|Présenation: Dessin maximum]]
-|[[Fichier:Pcdms.jpg|Présenation: Dessin maximum sans numéro]]
-|-
-|Avec numéro de case
-|Sans numéro de case
-|}
+| ![Présentation: Dessin maximum](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcdm.jpg) | ![Présentation: Dessin maximum sans numéro](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcdms.jpg) |
 
-## Présenation: Dessin maximum orientée distance partielle
+## Présentation: Dessin maximum orientée distance partielle
 
 | Avec numéro de case | Sans numéro de case |
 | ------------- |:-------------:|
-|[[Fichier:Pcdmp.jpg|Présenation: Dessin maximum orienté distance partielle]]
-|[[Fichier:Pcdmps.jpg|Présenation: Dessin maximum orienté distance partielle sans numéro]]
-|-
-|Avec numéro de case
-|Sans numéro de case
-|}
+| ![Présentation: Dessin maximum orienté distance partielle](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcdmp.jpg) | ![Présentation: Dessin maximum orienté distance partielle sans numéro](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcdmps.jpg) |
 
-## Présenation: Dessin maximum orientée distance totale
+## Présentation: Dessin maximum orientée distance totale
 
 | Avec numéro de case | Sans numéro de case |
 | ------------- |:-------------:|
-|[[Fichier:Pcdmt.jpg|Présenation: Dessin maximum orientée distance totale]]
-|[[Fichier:Pcdmts.jpg|Présenation: Dessin maximum orientée distance totale sans numéro]]
-|
+| ![Présentation: Dessin maximum orientée distance totale](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcdmt.jpg) | ![Présentation: Dessin maximum orientée distance totale sans numéro](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcdmts.jpg) |
 
 ## Présentation: Moto
 
 | Avec numéro de case | Sans numéro de case |
 | ------------- |:-------------:|
-| ![Présentation: Moto](pcmot.jpg) | ![Présentation: Moto sans numéro](pcmots.jpg) |
+| ![Présentation: Moto](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcmot.jpg) | ![Présentation: Moto sans numéro](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcmots.jpg) |
 
 ## Présentation: Moto orientée distance partielle
 
 | Avec numéro de case | Sans numéro de case |
 | ------------- |:-------------:|
-| ![Présentation: Moto orientée distance partielle](pcmotp.jpg) | ![Présentation: Moto orientée distance partielle sans numéro](pcmotps.jpg) |
+| ![Présentation: Moto orientée distance partielle](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcmotp.jpg) | ![Présentation: Moto orientée distance partielle sans numéro](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcmotps.jpg) |
 
 ## Présentation: Moto orientée distance totale
 
 | Avec numéro de case | Sans numéro de case |
 | ------------- |:-------------:|
-| ![Présentation: Moto orientée distance totale](pcmott.jpg) | ![Présentation: Moto orientée distance totale sans numéro](pcmotts.jpg) |
+| ![Présentation: Moto orientée distance totale](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcmott.jpg) | ![Présentation: Moto orientée distance totale sans numéro](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcmotts.jpg) |
 
 ## Présentation: Raid orienté distance partielle
 
 | Avec numéro de case | Sans numéro de case |
 | ------------- |:-------------:|
-| ![Présentation: Raid orienté distance partielle](pcrotp.jpg) | ![Présentation: Raid orienté distance partielle sans numéro](pcrotps.jpg) |
+| ![Présentation: Raid orienté distance partielle](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcrotp.jpg) | ![Présentation: Raid orienté distance partielle sans numéro](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcrotps.jpg) |
 
 ## Présentation: Raid orienté distance totale 
 

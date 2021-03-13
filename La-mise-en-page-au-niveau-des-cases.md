@@ -1,5 +1,11 @@
 [[JvRoad documentation|Accueil]] > [[Formation|Formation]] > La mise en page au niveau des cases
 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
 == Les présentations ==
 Il existe huit présentation différentes pour les cases. Pour chacune d'elle il est possible d'indiquer:
 * Si on souhaite afficher le numéro des cases (Choisir Options dans le menu Présentation)

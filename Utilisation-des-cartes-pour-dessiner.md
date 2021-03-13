@@ -8,29 +8,29 @@ Chaque dessin d'une case est le résultat de la superposition de cinq cartes. Le
 
 ## Les cartes 
 Pour chaque dessin d'une case, on dispose de cinq cartes qui seront superposées en transparence lors de l'impression. Les quatre premières cartes peuvent être du type:
-* [[Fichier: Mapcarref.gif|Carte: Carrefour]] Carrefour
-* [[Fichier: Maprondp.gif|Carte: Rond point]] Rond point
-* [[Fichier: Mapgrid.gif|Carte: Grille]] Grille
-* [[Fichier: Mapclip.gif|Carte: Cliparts]] Cliparts
-* [[Fichier: Mapcap.gif|Carte: Cap]] Cap
-* [[Fichier: Mapclock.gif|Carte: Heures]] Heures
-* [[Fichier: Maparc.gif|Carte: Arcs et plans]] Arcs et plans
-* [[Fichier: Maptext.gif|Carte: Texte]] Texte
-* [[Fichier: Mapvect.gif|Carte: Vectorielle]] Vectorielle
-* [[Fichier: Mapborne.gif|Carte: Bornes]] Bornes
-* [[Fichier: Mapmil.gif|Carte: Mille pattes]] Mille pattes
-* [[Fichier: Mapgif.gif|Carte: Image]] Image
-* [[Fichier: Maplinetext.gif|Carte: Lignes de texte]] Lignes de texte
-* [[Fichier: Mappont.gif|Carte: Ponts]] Ponts
-* [[Fichier: Mapville.gif|Carte: Villes]] Villes
+* ![Carte: Carrefour](mapcarref.gif) Carrefour
+* ![Carte: Rond point](maprondp.gif) Rond point
+* ![Carte: Grille](mapgrid.gif) Grille
+* ![Carte: Cliparts](mapclip.gif) Cliparts
+* ![Carte: Cap](mapcap.gif) Cap
+* ![Carte: Heures](mapclock.gif) Heures
+* ![Carte: Arcs et plans](maparc.gif) Arcs et plans
+* ![Carte: Texte](maptext.gif) Texte
+* ![Carte: Vectorielle](mapvect.gif) Vectorielle
+* ![Carte: Bornes](mapborne.gif) Bornes
+* ![Carte: Mille pattes](mapmil.gif) Mille pattes
+* ![Carte: Image](mapgif.gif) Image
+* ![Carte: Lignes de texte](maplinetext.gif) Lignes de texte
+* ![Carte: Ponts](mappont.gif) Ponts
+* ![Carte: Villes](mapville.gif) Villes
 
 La dernière carte est du type Objets. Dans cette carte, la zone de dessin est décomposée en une grille de 10 cases par 10 cases dans lesquelles on peut placer des objets comme une maison, un hopital, ... Sur l'image qui suit, nous pouvons distinguer une grande maison (rectangle avec les diagonales en noir).
 
-[[Fichier:Fmtsup4.jpg|Carte objets avec un rond point en rouge]]
+[[Fichier:fmtsup4.jpg|Carte objets avec un rond point en rouge]]
 
 Comme le montre l'image de ci-dessus, lorsque plusieurs cartes sont utilisées pour réaliser le dessin, les cartes qui ne sont pas en cours d'édition sont affichées en rouge au lieu d'être en noir. A l'impression toutes les cartes seront dessinées en noir comme le montre l'image de ci-dessous.
 
-[[Fichier:Fmtsup5.jpg|Résultat final d'une case]]
+[[Fichier:fmtsup5.jpg|Résultat final d'une case]]
 
 ## Et maintenant 
 Revoir: [[Formation : Les concepts de base|Les concepts de base]] | Prochaine étape: [[Formation : Les types de traits|Les types de traits]]

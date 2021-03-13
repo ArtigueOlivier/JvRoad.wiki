@@ -1,4 +1,4 @@
-[[JvRoad documentation|Home]] > [[Manuel de référence|Manuel de référence]] > [[Manuel de référence : Les commandes du menu|Commande du menu]] > Livre
+[[JvRoad documentation|Home]] > [[Manuel de référence|Manuel de référence]] > [[Manuel de référence : Les commandes du menu|Les commandes du menu]] > Livre
 
 ### Nouveau (Alt+LN ou Ctrl+N) 
 ![Nouveau](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/new.gif)

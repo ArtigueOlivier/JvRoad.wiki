@@ -12,8 +12,8 @@ Note : JvRoad reste un programme informatique parmi tant d'autre, cela étant di
 
 # [[Installation|Installation]] 
 * [[Windows|Windows]]
-* [[Installation|Linux / Mac]]
-* [[Installation|Licences]]
+* [[Linux / Mac|Installation]]
+* [[Licences|Installation]]
 
 # [[Formation|Formation]] 
 * [[Formation|Les éléments d'un road book]]

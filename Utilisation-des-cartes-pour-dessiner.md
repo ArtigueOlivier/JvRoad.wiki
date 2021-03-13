@@ -26,11 +26,11 @@ Pour chaque dessin d'une case, on dispose de cinq cartes qui seront superposées
 
 La dernière carte est du type Objets. Dans cette carte, la zone de dessin est décomposée en une grille de 10 cases par 10 cases dans lesquelles on peut placer des objets comme une maison, un hopital, ... Sur l'image qui suit, nous pouvons distinguer une grande maison (rectangle avec les diagonales en noir).
 
-[[Fichier:fmtsup4.jpg|Carte objets avec un rond point en rouge]]
+![Carte objets avec un rond point en rouge](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/fmtsup4.jpg)
 
 Comme le montre l'image de ci-dessus, lorsque plusieurs cartes sont utilisées pour réaliser le dessin, les cartes qui ne sont pas en cours d'édition sont affichées en rouge au lieu d'être en noir. A l'impression toutes les cartes seront dessinées en noir comme le montre l'image de ci-dessous.
 
-[[Fichier:fmtsup5.jpg|Résultat final d'une case]]
+![Résultat final d'une case](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/fmtsup5.jpg)
 
 ## Et maintenant 
 Revoir: [[Formation : Les concepts de base|Les concepts de base]] | Prochaine étape: [[Formation : Les types de traits|Les types de traits]]

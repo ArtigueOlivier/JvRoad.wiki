@@ -1,0 +1,20 @@
+[[JvRoad documentation|Home]] > [[Manuel de référence|Manuel de référence]] > Les boutons
+
+Les boutons par thèmes:
+* [[Les arcs|les arcs]]
+* [[Les bornes|les bornes]]
+* [[Les cartes|les cartes]]
+* [[Les manipulations vectorielles|les manipulations vectorielles]]
+* [[Les cliparts|les cliparts]]
+* [[Les données de la case|les données de la case]]
+* [[Les données du livre|les données du livre]]
+* [[L'édition|l'édition]]
+* [[Les fichiers|les fichiers]]
+* [[Les manipulations d'images|les manipulations d'images]]
+* [[L'impression|l'impression]]
+* [[Les objets|les objets]]                                            
+* [[Les outils|les outils]]
+* [[La navigation|la navigation]]
+* [[Les ponts|les ponts]]
+* [[Les traits|les traits]]
+* [[Les vues d'affichage|les vues d'affichage]]

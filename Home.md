@@ -16,9 +16,9 @@ Note : JvRoad reste un programme informatique parmi tant d'autre, cela étant di
 * [[Licences|Installation]]
 
 # [[Formation|Formation]] 
-* [[Formation|Les éléments d'un road book]]
-* [[Formation| La création d'un road book]]
-* [[Formation|Créer ses propres objets]]
+* [[Les éléments d'un road book|Formation]]
+* [[La création d'un road book|Formation]]
+* [[Créer ses propres objets|Formation]]
 
 # [[Manuel de référence|Manuel de référence]] 
 * [[Manuel de référence : Les commandes du menu|Les commandes du menu]]

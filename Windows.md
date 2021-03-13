@@ -1,4 +1,4 @@
-[[JvRoad documentation|Accueil]] > Installation
+[[JvRoad documentation|Home]] > Installation
 
 ## Windows
 * [[Windows: Les prérequis|Les Prérequis]]

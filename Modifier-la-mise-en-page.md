@@ -30,7 +30,7 @@ Le plus simple c'est de choisir sa présentation parmi la liste disponible dans 
 * Raid orienté distance partielle
 * Raid orienté distance totale
  
-== Agencement des pages ==
+## Agencement des pages 
 Pour choisir son agencement, le plus simple, c'est de faire apparaître la fenêtre d'aperçu avant impression afin de choisir l'agencement qui vous convient. Pour cela, choisir Aperçu impression dans le menu Livre ou bien un clic sur ![Aperçu avant impression](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/preview.gif). Vous aurez à votre disposition les agencements suivants:
 * Deux colonnes par page
 * Une colonne par page

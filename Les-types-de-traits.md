@@ -14,7 +14,7 @@ Les types de traits qui sont accessibles via le menu Carte ou via la palette de 
 * ![Sentier: Destination](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/lsendst.gif) Pour sélectionner le trait correspondant à une destination sur un sentier ou hors piste.
 * ![Sentier: Destination inversée](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/lsendsti.gif) Pour sélectionner le trait correspondant à une destination inverse sur un sentier ou hors piste.
 * ![Sentier: Origine](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/lsensrc.gif) Pour sélectionner le trait correspondant à une origine sur un sentier ou hors piste.
-* ![Sentier: Origine inversée](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/lsensrci.gi) Pour sélectionner le trait correspondant à une origine inverse sur un sentier ou hors piste.
+* ![Sentier: Origine inversée](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/lsensrci.gif) Pour sélectionner le trait correspondant à une origine inverse sur un sentier ou hors piste.
 
 ### Chemin
 * ![Chemin](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/linepath.gif)  Pour sélectionner le trait correspondant à un chemin.

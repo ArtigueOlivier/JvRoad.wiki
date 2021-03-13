@@ -12,7 +12,7 @@ Les cases
 La mise en page 
 
 ## Exemple d'une case
-[[Fichier:CD-Rom/doc/images/case.jpg|Case]]![Case](CD-Rom/doc/images/case.jpg)
+[[Fichier:CD-Rom/doc/images/case.jpg|Case]]![Case](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/case.jpg)
 
 La distance totale (à droite) et le numéro de la case sont des éléments qui sont calculés automatiquement par le logiciel. La saisie de la distance de gauche, le choix des petits dessins en dessous de celle-ci et le texte de la case ne pose pas de problème particulier au niveau de la définition (les boite de dialogues sont très simple). A contrario, la réalisation du dessin demande quelques minutes de concentration la première fois pour comprendre l'usage des cartes. Dans la suite de ce document, nous allons voir les différents outils dont nous disposons pour définir un dessin.
 

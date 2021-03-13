@@ -7,7 +7,7 @@ Il existe huit présentation différentes pour les cases. Pour chacune d'elle il
 
 ## Présenation: Défaut
 
-| Tables        | Are           |
+| Avec numéro de case | Sans numéro de case |
 | ------------- |:-------------:|
 | ![Présentation case par défaut](pcdef.jpg) | ![Présentation case par défaut sans numéro](pcdefs.jpg) |
 | Avec numéro de case | Sans numéro de case |

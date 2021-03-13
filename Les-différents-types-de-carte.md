@@ -21,7 +21,7 @@ Cette carte permet de dessiner un rond point. Les interactions possibles sont:
 
 ## Grille
 
-![Carte d'assistance: Grille](grille.jpg)
+![Carte d'assistance: Grille](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/grille.jpg)
 
 Cette carte permet de dessiner selon une grille. Les interactions possibles sont:
 * Clic gauche sur un trait pour placer.

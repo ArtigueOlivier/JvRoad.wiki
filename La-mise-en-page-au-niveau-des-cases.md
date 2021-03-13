@@ -132,7 +132,11 @@ Il existe huit présentation différentes pour les cases. Pour chacune d'elle il
 
 ## Présenation: Raid orienté distance totale 
 
-
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 | ![Présenation: Raid orienté distance totale](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcrott.jpg) | ![Présenation: Raid orienté distance totale sans numéro](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcrotts.jpg) |
 | Avec numéro de case | Sans numéro de case |
 

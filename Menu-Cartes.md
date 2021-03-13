@@ -1,4 +1,4 @@
-[[JvRoad documentation|Home]( > [[Manuel de référence|Manuel de référence]( > [[Manuel de référence : Les commandes du menu|Les commandes du menu]( > Cartes
+[[JvRoad documentation|Home]] > [[Manuel de référence|Manuel de référence]] > [[Manuel de référence : Les commandes du menu|Les commandes du menu]] > Cartes
 
 ### Type de carte - Carrefour (Alt+CTC) 
 ![Carte carrefour](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/mapcarref.gif)

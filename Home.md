@@ -11,7 +11,7 @@ Il existe trois versions de JvRoad, la première dite d'Evaluation est gratuite 
 Note : JvRoad reste un programme informatique parmi tant d'autre, cela étant dit il ne pourra pas être tenu pour responsable des préjudices ou dommages de quelque nature que ce soit pouvant résulter de son utilisation. Toute reproduction, même partielle, par quelque procédé que ce soit est interdite sans autorisation préalable. Une copie par Xérographie, photographie, bande magnétique ou autre, constitue une contrefaçon passible des peines prévues par la loi (du 11 mars 1957 et du 3 juillet 1985) sur la protection des droits d'auteur.
 
 # [[Installation|Installation]] 
-* [[Installation|Windows]]
+* [[Windows|Windows]]
 * [[Installation|Linux / Mac]]
 * [[Installation|Licences]]
 

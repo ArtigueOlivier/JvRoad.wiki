@@ -1,4 +1,4 @@
-[[JvRoad documentation|Accueil]] > [[Formation|Formation]] > Modifier la mise en page
+[[JvRoad documentation|Home]] > [[Formation|Formation]] > Modifier la mise en page
 
 ## Les Options 
 Pour y accéder, choisir Options dans le menu Présentation. La boîte de dialogue suivante apparaît:

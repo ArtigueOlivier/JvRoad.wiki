@@ -33,7 +33,7 @@ Il existe huit présentation différentes pour les cases. Pour chacune d'elle il
 
 | Avec numéro de case | Sans numéro de case |
 | ------------- |:-------------:|
-| ![Présentation: Rallye orientée distance totale](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcralt.jpg) | [Présentation: Rallye orientée distance totale sans numéro](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcralts.jpg) |
+| ![Présentation: Rallye orientée distance totale](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcralt.jpg) | ![Présentation: Rallye orientée distance totale sans numéro](https://github.com/ArtigueOlivier/JvRoad/blob/master/CD-Rom/doc/images/pcralts.jpg) |
 
 ## Présentation: Dessin maximum
 

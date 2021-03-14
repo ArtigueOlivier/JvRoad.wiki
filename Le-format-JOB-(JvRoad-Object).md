@@ -51,30 +51,14 @@ où
 ### Tracé: Ligne 
 Permet de tracer une ligne d'un point de départ à un point d'arrivée.
 Code: LIGNE ou LINE.
-{| class="wikitable"
-!colspan="3"|Paramètres
-|-
-!|Nom 
-!|Type de valeur 
-!|Signification 
-|-
-|xi
-|Valeur entière comprise entre 0 et 50
-|Point de départ en x
-|-
-|yi
-|Valeur entière comprise entre 0 et 50
-|Point de depart en y
-|-
-|xf
-|Valeur entière comprise entre 0 et 50
-|Point d'arrivée en x
-|-
-|yf
-|Valeur entière comprise entre 0 et 50
-|Point d'arrivée en y
-|}
-Exemple de syntaxe théorique
+#### Paramètres
+| Nom | Type de valeur | Signification |
+| xi | Valeur entière comprise entre 0 et 50 | Point de départ en x |
+| yi | Valeur entière comprise entre 0 et 50 | Point de depart en y |
+| xf | Valeur entière comprise entre 0 et 50 | Point d'arrivée en x |
+| yf | Valeur entière comprise entre 0 et 50 | Point d'arrivée en y |
+
+#### Exemple de syntaxe théorique
 <pre>
 Action<x>=LINE;xi;yi;xf;yf;
 </pre>

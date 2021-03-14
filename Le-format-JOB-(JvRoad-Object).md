@@ -52,7 +52,7 @@ où
 Permet de tracer une ligne d'un point de départ à un point d'arrivée.
 Code: LIGNE ou LINE.
 #### Paramètres
-| Nom        | Type de valeur           | Signification  |
+| Nom | Type de valeur | Signification |
 | ------------- |:-------------:| -----:|
 | xi | Valeur entière comprise entre 0 et 50 | Point de départ en x |
 | yi | Valeur entière comprise entre 0 et 50 | Point de depart en y |

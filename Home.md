@@ -28,5 +28,5 @@ Note : JvRoad reste un programme informatique parmi tant d'autre, cela étant di
 * [[Manuel de référence : Le format JOB (JvRoad Object)|Le format JOB (JvRoad Object)]]
 
 # [[Support|Support]] 
-* [[Support : Nous contacter|Nous contacter]]
+* [[Support|Support]]
 

@@ -71,30 +71,15 @@ Action0=LINE;2;2;45;40;
 ### Tracé: Rectangle 
 Permet de tracé un rectangle dont l'intérieur est transparent. Le point initial est en haut à gauche, tandis que le point final est en bas à droite.
 Code: RECT
-{| class="wikitable"
-!colspan="3"|Paramètres
-|-
-!|Nom 
-!|Type de valeur 
-!|Signification 
-|-
-|xi
-|Valeur entière comprise entre 0 et 50
-|Point de départ en x
-|-
-|yi
-|Valeur entière comprise entre 0 et 50
-|Point de depart en y
-|-
-|xf
-|Valeur entière comprise entre 0 et 50
-|Point final en x
-|-
-|yf
-|Valeur entière comprise entre 0 et 50
-|Point final en y
-|}
-Exemple de syntaxe théorique
+#### Paramètres
+| Nom | Type de valeur | Signification |
+|:-------------:|:-------------:|:-----:|
+| xi | Valeur entière comprise entre 0 et 50 | Point de départ en x |
+| yi | Valeur entière comprise entre 0 et 50 | Point de depart en y |
+| xf | Valeur entière comprise entre 0 et 50 | Point final en x |
+| yf | Valeur entière comprise entre 0 et 50 | Point final en y |
+
+#### Exemple de syntaxe théorique
 <pre>
 Action<x>=RECT;xi;yi;xf;yf;
 </pre>
@@ -106,30 +91,14 @@ Action0=RECT;2;2;45;40;
 ### Tracé: Pavé ou rectangle plein 
 Permet de tracé un rectangle dont l'intérieur est plein. Le point initial est en haut à gauche, tandis que le point final est en bas à droite.
 Code: PAVE
-{| class="wikitable"
-!colspan="3"|Paramètres
-|-
-!|Nom 
-!|Type de valeur 
-!|Signification 
-|-
-|xi
-|Valeur entière comprise entre 0 et 50
-|Point de départ en x
-|-
-|yi
-|Valeur entière comprise entre 0 et 50
-|Point de depart en y
-|-
-|xf
-|Valeur entière comprise entre 0 et 50
-|Point final en x
-|-
-|yf
-|Valeur entière comprise entre 0 et 50
-|Point final en y
-|}
-Exemple de syntaxe théorique
+#### Paramètres
+| Nom | Type de valeur | Signification |
+|:-------------:|:-------------:|:-----:|
+| xi | Valeur entière comprise entre 0 et 50 | Point de départ en x |
+| yi | Valeur entière comprise entre 0 et 50 | Point de depart en y |
+| xf | Valeur entière comprise entre 0 et 50 | Point final en x |
+| yf | Valeur entière comprise entre 0 et 50 | Point final en y |
+#### Exemple de syntaxe théorique
 <pre>
 Action<x>=PAVE;xi;yi;xf;yf;
 </pre>
@@ -141,30 +110,14 @@ Action0=PAVE;2;2;45;40;
 ### Tracé: Ellipse 
 Permet de tracé une ellipse dont l'intérieur est transparent. L'ellipse s'inscrit dans un rectangle délimité par deux point. Le centre de l'ellipse correspond au centre du rectangle (intersection des diagonales du rectangle). Le point initial est en haut à gauche, tandis que le point final est en bas à droite. Si Le mode Symetry est activé et que largeur et la hauteur du rectangle sont identiques, alors on obtient un cercle.
 Code: CERCLE ou CIRCLE
-{| class="wikitable"
-!colspan="3"|Paramètres
-|-
-!|Nom 
-!|Type de valeur 
-!|Signification 
-|-
-|xi
-|Valeur entière comprise entre 0 et 50
-|Point de départ en x
-|-
-|yi
-|Valeur entière comprise entre 0 et 50
-|Point de depart en y
-|-
-|xf
-|Valeur entière comprise entre 0 et 50
-|Point final en x
-|-
-|yf
-|Valeur entière comprise entre 0 et 50
-|Point final en y
-|}
-Exemple de syntaxe théorique
+#### Paramètres
+| Nom | Type de valeur | Signification |
+|:-------------:|:-------------:|:-----:|
+| xi | Valeur entière comprise entre 0 et 50 | Point de départ en x |
+| yi | Valeur entière comprise entre 0 et 50 | Point de depart en y |
+| xf | Valeur entière comprise entre 0 et 50 | Point final en x |
+| yf | Valeur entière comprise entre 0 et 50 | Point final en y |
+#### Exemple de syntaxe théorique
 <pre>
 Action<x>=CIRCLE;xi;yi;xf;yf;
 </pre>
@@ -176,30 +129,14 @@ Action0=CIRCLE;2;2;45;40;
 ### Tracé: Ellipse pleine 
 Permet de tracé une ellipse dont l'intérieur est plein. L'ellipse s'inscrit dans un rectangle délimité par deux point. Le centre de l'ellipse correspond au centre du rectangle (intersection des diagonales du rectangle). Le point initial est en haut à gauche, tandis que le point final est en bas à droite. Si Le mode Symetry est activé et que largeur et la hauteur du rectangle sont identiques, alors on obtient un cercle.
 Code: ELLIPSE
-{| class="wikitable"
-!colspan="3"|Paramètres
-|-
-!|Nom 
-!|Type de valeur 
-!|Signification 
-|-
-|xi
-|Valeur entière comprise entre 0 et 50
-|Point de départ en x
-|-
-|yi
-|Valeur entière comprise entre 0 et 50
-|Point de depart en y
-|-
-|xf
-|Valeur entière comprise entre 0 et 50
-|Point final en x
-|-
-|yf
-|Valeur entière comprise entre 0 et 50
-|Point final en y
-|}
-Exemple de syntaxe théorique
+#### Paramètres
+| Nom | Type de valeur | Signification |
+|:-------------:|:-------------:|:-----:|
+| xi | Valeur entière comprise entre 0 et 50 | Point de départ en x |
+| yi | Valeur entière comprise entre 0 et 50 | Point de depart en y |
+| xf | Valeur entière comprise entre 0 et 50 | Point final en x |
+| yf | Valeur entière comprise entre 0 et 50 | Point final en y |
+#### Exemple de syntaxe théorique
 <pre>
 Action<x>=ELLIPSE;xi;yi;xf;yf;
 </pre>
@@ -211,38 +148,16 @@ Action0=ELLIPSE;2;2;45;40;
 ### Tracé: Arc 
 Permet de tracé un arc. L'arc s'inscrit dans un rectangle délimité par deux point. Le point initial est en haut à gauche, tandis que le point final est en bas à droite. 
 Code: ELLIPSE
-{| class="wikitable"
-!colspan="3"|Paramètres
-|-
-!|Nom 
-!|Type de valeur 
-!|Signification 
-|-
-|xi
-|Valeur entière comprise entre 0 et 50
-|Point de départ en x
-|-
-|yi
-|Valeur entière comprise entre 0 et 50
-|Point de depart en y
-|-
-|xf
-|Valeur entière comprise entre 0 et 50
-|Point final en x
-|-
-|yf
-|Valeur entière comprise entre 0 et 50
-|Point final en y
-|-
-|ai
-|Valeur entière comprise entre 0 et 359
-|Angle de départ en degrés
-|-
-|af
-|Valeur entière comprise entre 0 et 359
-|Angle d'arrivée en degrés
-|}
-Exemple de syntaxe théorique
+#### Paramètres
+| Nom | Type de valeur | Signification |
+|:-------------:|:-------------:|:-----:|
+| xi | Valeur entière comprise entre 0 et 50 | Point de départ en x |
+| yi | Valeur entière comprise entre 0 et 50 | Point de depart en y |
+| xf | Valeur entière comprise entre 0 et 50 | Point final en x |
+| yf | Valeur entière comprise entre 0 et 50 | Point final en y |
+| ai | Valeur entière comprise entre 0 et 359 | Angle de départ en degrés |
+| af | Valeur entière comprise entre 0 et 359 | Angle d'arrivée en degrés |
+#### Exemple de syntaxe théorique
 <pre>
 Action<x>=ARC;xi;yi;xf;yf;ai;af;
 </pre>
